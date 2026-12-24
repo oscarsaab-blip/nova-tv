@@ -1,0 +1,68 @@
+# Nova TV
+
+**Launcher propio para Android TV**, hecho por Óscar ([@oscarsaab-blip](https://github.com/oscarsaab-blip)). Una pantalla de inicio limpia y rápida para cajas y televisores Android TV: tus apps y canales en tarjetas grandes, fondo que cambia con la hora y el tiempo, isla de música con ecualizador real, y actualización por internet desde la propia tele.
+
+![Pantalla de inicio de Nova TV](img/inicio.png)
+
+> Estas son **mis modificaciones** de Nova TV. El paquete es `com.novatv.launcher`.
+
+---
+
+## ✨ Qué trae
+
+- **Tarjetas grandes** para tus apps y accesos favoritos, con fondos propios (imagen o vídeo) por tarjeta.
+- **Fondo adaptativo**: cambia según la **hora** (amanecer, día, atardecer, noche) y según el **tiempo** de tu ciudad (sol, nubes, lluvia, nieve…).
+- **Isla de música** arriba: muestra lo que suena con un **ecualizador real** de la salida de audio.
+- **Carpetas** para agrupar apps, con nombre propio.
+- **Tu nombre a mano**: pulsa el círculo de arriba a la derecha y escríbelo con el mando. El saludo pasa a «Hola, _nombre_» y el avatar muestra tu inicial.
+- **El tiempo** de tu ciudad en una tarjeta, con la previsión de los próximos días.
+- **Actualización por internet**: Nova se comprueba sola y puedes **buscar actualizaciones** desde la propia tele (abajo a la izquierda, en la versión).
+- **Funciones de TV**: en un **televisor con entradas HDMI**, Nova añade sola una columna con las entradas y accesos de TV. En una caja (sin entradas HDMI) no aparece.
+
+![Escribir tu nombre con el mando](img/nombre.png)
+
+---
+
+## 📦 Ediciones — elige por la potencia del aparato
+
+Son el **mismo Nova**, cambia solo cuánto mueve el fondo (para que vaya fino en aparatos flojos):
+
+| Edición | Tamaño | Para qué |
+|---|---|---|
+| **lite** | ~1,5 MB | Fondo adaptativo, **sin** animación. Procesadores flojos. |
+| **plus** | ~1,5 MB | Fondo **animado** (lluvia/nieve/nubes/rayos). Gama media. |
+| **ultra** | ~36 MB | **Todo**: vídeo al enfocar + fondo animado. Cajas potentes. |
+
+Las tres se actualizan entre sí (mismo paquete): puedes pasar de una a otra sin desinstalar.
+
+---
+
+## ✅ Compatibilidad
+
+- **Android TV 9 o superior** (API 28+).
+- Cajas (TV box) y televisores Android TV.
+- En televisores **con entradas HDMI** se activan solas las funciones de TV (columna de entradas).
+
+---
+
+## ⬇️ Instalación
+
+1. En **[Releases](https://github.com/oscarsaab-blip/nova-tv/releases/latest)**, descarga el APK de tu edición: `NovaTV-Oscar-lite.apk`, `-plus.apk` o `-ultra.apk`.
+2. Pásalo a la tele (USB, o descárgalo en ella) e instálalo. La primera vez tendrás que **permitir «instalar apps desconocidas»** al instalador que uses.
+3. Ábrelo. Si quieres que arranque como pantalla de inicio, ponlo por defecto en los ajustes de Android TV.
+
+---
+
+## 🔄 Actualizaciones
+
+Nova mira si hay versión nueva **al arrancar** y lo avisa en la versión (abajo a la izquierda). Para buscarla a mano, **enfoca la versión y pulsa OK** → _Buscar actualizaciones_. Si hay una nueva, Nova la **descarga e instala** sola (tú solo confirmas). Como todas van firmadas igual, se instala **encima** de la que tengas sin perder tus ajustes.
+
+---
+
+## 📒 Novedades
+
+Mira cada versión en **[Releases](https://github.com/oscarsaab-blip/nova-tv/releases)** — ahí está lo que cambia en cada una.
+
+---
+
+_Proyecto personal de Óscar. Nombres y logotipos de terceros pertenecen a sus dueños._
