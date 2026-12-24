@@ -23,6 +23,18 @@
 
 ---
 
+## 🎬 En acción
+
+**Isla de música con ecualizador real.** Cuando suena música, aparece arriba lo que estás escuchando y un ecualizador que se mueve con el audio de verdad. En la **2.22** afiné el ecualizador midiendo el rango real de cada banda, así las barras de agudos (las de la derecha) ahora se mueven mucho más:
+
+![Ecualizador de la isla de música](img/ecualizador.gif)
+
+**Vídeo al enfocar la tarjeta** (edición *ultra*). Al moverte por las tarjetas, la que enfocas cobra vida con un vídeo de fondo:
+
+![Vídeo al enfocar una tarjeta](img/video-al-enfocar.gif)
+
+---
+
 ## 📦 Ediciones — elige por la potencia del aparato
 
 Son el **mismo Nova**, cambia solo cuánto mueve el fondo (para que vaya fino en aparatos flojos):
@@ -31,7 +43,7 @@ Son el **mismo Nova**, cambia solo cuánto mueve el fondo (para que vaya fino en
 |---|---|---|
 | **lite** | ~1,5 MB | Fondo adaptativo, **sin** animación. Procesadores flojos. |
 | **plus** | ~1,5 MB | Fondo **animado** (lluvia/nieve/nubes/rayos). Gama media. |
-| **ultra** | ~36 MB | **Todo**: vídeo al enfocar + fondo animado. Cajas potentes. |
+| **ultra** | ~19 MB | **Todo**: vídeo al enfocar + fondo animado. Cajas potentes y TV. |
 
 Las tres se actualizan entre sí (mismo paquete): puedes pasar de una a otra sin desinstalar.
 
@@ -56,6 +68,8 @@ Las tres se actualizan entre sí (mismo paquete): puedes pasar de una a otra sin
 ## 🔄 Actualizaciones
 
 Nova mira si hay versión nueva **al arrancar** y lo avisa en la versión (abajo a la izquierda). Para buscarla a mano, **enfoca la versión y pulsa OK** → _Buscar actualizaciones_. Si hay una nueva, Nova la **descarga e instala** sola (tú solo confirmas). Como todas van firmadas igual, se instala **encima** de la que tengas sin perder tus ajustes.
+
+![Buscar actualizaciones desde la tele](img/actualizar.png)
 
 ---
 
