@@ -63,6 +63,15 @@ Las tres se actualizan entre sí (mismo paquete): puedes pasar de una a otra sin
 2. Pásalo a la tele (USB, o descárgalo en ella) e instálalo. La primera vez tendrás que **permitir «instalar apps desconocidas»** al instalador que uses.
 3. Ábrelo. Si quieres que arranque como pantalla de inicio, ponlo por defecto en los ajustes de Android TV.
 
+> **⚠️ Si sale «Aplicación bloqueada para proteger tu dispositivo» (Google Play Protect)**
+> Es normal al instalar una app de fuera de la Play Store; Nova no tiene nada malo. Pulsa **«Instalar de todos modos»** y seguirá.
+>
+> En **algunos aparatos más estrictos** el aviso solo te deja **«Entendido»** y cancela. En ese caso, desactiva el análisis antes de instalar:
+> **Play Store → tu perfil (arriba a la derecha) → Play Protect → ⚙️ ajustes → apaga «Analizar apps con Play Protect»**.
+> Vuelve a instalar el APK y ya te dejará. Luego puedes volver a activarlo si quieres.
+>
+> _Esto solo pasa en la **primera** instalación. Después, Nova se actualiza sola y Play Protect ya no molesta (una actualización de una app ya instalada no se bloquea)._
+
 ---
 
 ## 🔄 Actualizaciones
