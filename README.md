@@ -1,4 +1,4 @@
-# Nova TV
+# Nova TV by Óscar
 
 **Launcher propio para Android TV**, hecho por Óscar ([@oscarsaab-blip](https://github.com/oscarsaab-blip)). Una pantalla de inicio limpia y rápida para cajas y televisores Android TV: tus apps y canales en tarjetas grandes, fondo que cambia con la hora y el tiempo, isla de música con ecualizador real, y actualización por internet desde la propia tele.
 
@@ -59,7 +59,7 @@ Las tres se actualizan entre sí (mismo paquete): puedes pasar de una a otra sin
 
 ## ⬇️ Instalación
 
-1. En **[Releases](https://github.com/oscarsaab-blip/nova-tv/releases/latest)**, descarga el APK de tu edición: `NovaTV-Oscar-lite.apk`, `-plus.apk` o `-ultra.apk`.
+1. En **[Releases](https://github.com/oscarsaab-blip/nova-tv/releases/latest)**, descarga el APK de tu edición: `NovaTV-by-Oscar-lite.apk`, `-plus.apk` o `-ultra.apk`.
 2. Pásalo a la tele (USB, o descárgalo en ella) e instálalo. La primera vez tendrás que **permitir «instalar apps desconocidas»** al instalador que uses.
 3. Ábrelo. Si quieres que arranque como pantalla de inicio, ponlo por defecto en los ajustes de Android TV.
 
