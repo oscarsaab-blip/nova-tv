@@ -33,6 +33,10 @@
 
 ![Vídeo al enfocar una tarjeta](img/video-al-enfocar.gif)
 
+**Funciones de TV: entradas y vídeo al enfocar.** En un televisor, Nova añade sola la fila de **entradas** (TV, HDMI 1-4) y, al moverte por las tarjetas, la que enfocas cobra vida con vídeo:
+
+![Entradas de TV y vídeo al enfocar una tarjeta](img/entradas-tv.gif)
+
 ---
 
 ## 📦 Ediciones — elige por la potencia del aparato
